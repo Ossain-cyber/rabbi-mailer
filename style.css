@@ -1,0 +1,9 @@
+/* style.css: Common styles, light theme */
+body { font-family: Arial; background: #f9f9f9; color: #222; margin:0; padding:0; }
+nav { background: #fff; padding: 10px 20px; display:flex; justify-content:space-between; align-items:center; box-shadow: 0 2px 5px rgba(0,0,0,0.1);}
+nav a, nav span { margin-left: 15px; cursor:pointer; }
+section { padding: 20px; }
+input, textarea { width:100%; padding:10px; margin:5px 0; }
+button { padding:10px 15px; cursor:pointer; background:#4CAF50; color:#fff; border:none; border-radius:5px; }
+.loader { position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); font-size:50px; display:none; }
+footer { text-align:center; margin-top:20px; font-size:14px; color:#555; }

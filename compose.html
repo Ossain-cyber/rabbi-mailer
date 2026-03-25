@@ -1,0 +1,33 @@
+<!-- compose.html: Page to compose emails -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rabbi Mailer - Compose</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loader" class="loader">🐇</div>
+
+  <nav>
+    <h1>Rabbi Mailer</h1>
+    <a href="dashboard.html">Dashboard</a>
+    <span id="logout" onclick="logout()">Logout</span>
+  </nav>
+
+  <section>
+    <h2>Compose Email</h2>
+    <input type="text" id="subject" placeholder="Subject">
+    <textarea id="message" placeholder="Message"></textarea>
+    <input type="text" id="receivers" placeholder="Receiver emails, comma separated">
+    <button onclick="sendEmail()">Send</button>
+    <p id="sendStatus"></p>
+  </section>
+
+  <footer>
+    For collaborations, contact Whatsapp +2349058562478
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

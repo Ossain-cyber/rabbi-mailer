@@ -1,0 +1,31 @@
+<!-- dashboard.html: User dashboard -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rabbi Mailer - Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loader" class="loader">🐇</div>
+
+  <nav>
+    <h1>Rabbi Mailer</h1>
+    <a href="compose.html">Compose Email</a>
+    <a href="subscribe.html">Subscribe</a>
+    <span id="logout" onclick="logout()">Logout</span>
+  </nav>
+
+  <section>
+    <h2>Welcome, <span id="userName"></span></h2>
+    <p>Subscription Status: <span id="subStatus"></span></p>
+    <p>Trial Days Left: <span id="trialLeft"></span></p>
+  </section>
+
+  <footer>
+    For collaborations, contact Whatsapp +2349058562478
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

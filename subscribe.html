@@ -1,0 +1,34 @@
+<!-- subscribe.html: Subscription / payment page -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rabbi Mailer - Subscribe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loader" class="loader">🐇</div>
+
+  <nav>
+    <h1>Rabbi Mailer</h1>
+    <a href="dashboard.html">Dashboard</a>
+    <span id="logout" onclick="logout()">Logout</span>
+  </nav>
+
+  <section>
+    <h2>Weekly Subscription: ₦100</h2>
+    <p>Bank: GTBank</p>
+    <p>Account Number: 1028055572</p>
+    <p>Account Name: Lawal Hussain</p>
+    <input type="text" id="reference" placeholder="Enter transaction reference">
+    <button onclick="submitPayment()">Submit Payment</button>
+    <p id="paymentStatus"></p>
+  </section>
+
+  <footer>
+    For collaborations, contact Whatsapp +2349058562478
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

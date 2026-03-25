@@ -1,0 +1,35 @@
+<!-- index.html: Login / Signup page -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rabbi Mailer - Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Rabbit Loader -->
+  <div id="loader" class="loader">🐇</div>
+
+  <!-- Login Form -->
+  <div id="loginForm">
+    <h1>Rabbi Mailer</h1>
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="password" id="password" placeholder="Password" required>
+    <button onclick="login()">Login</button>
+    <p>Don't have an account? <span onclick="showSignup()">Sign Up</span></p>
+  </div>
+
+  <!-- Signup Form -->
+  <div id="signupForm" style="display:none;">
+    <h1>Create Account</h1>
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="email" id="signupEmail" placeholder="Email" required>
+    <input type="password" id="signupPassword" placeholder="Password" required>
+    <input type="text" id="phone" placeholder="Phone Number" required>
+    <button onclick="signup()">Sign Up</button>
+    <p>Already have an account? <span onclick="showLogin()">Login</span></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
